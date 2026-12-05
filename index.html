@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The personal website of Narayan G. Sabhahit.">
+    <title>Narayan G. Sabhahit</title>
+    <!-- Tab icon: a Georgia "N" on lilac. Keep these files next to index.html. -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="stylesheet" href="styles.css?v=2026-12-carousel">
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <!-- CONTENT: Your name and contact links. -->
+        <h1>Narayan G. Sabhahit</h1>
+        <address class="contact-links" aria-label="Contact links">
+          <div><a href="mailto:sabhahit.n@northeastern.edu">sabhahit.n@northeastern.edu</a></div>
+          <!-- One profile per line. The dots between them are added automatically. -->
+          <div>
+            <span class="profile"><a href="https://scholar.google.com/citations?hl=en&amp;user=otM4rPgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></span>
+            <span class="profile"><a href="https://www.networkscienceinstitute.org/people/narayan-sabhahit" target="_blank" rel="noopener noreferrer">NetSI</a></span>
+            <span class="profile"><a href="https://bsky.app/profile/narayansabhahit.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a></span>
+            <span class="profile"><a href="https://www.linkedin.com/in/narayan-sabhahit-56a00620a/" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+          </div>
+        </address>
+
+        <!-- CONTENT: Main navigation. Each link opens a section in this file. -->
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#about" aria-current="page">About</a>
+          <a href="#research">Research</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#blogs">Blogs</a>
+          <a href="#travels">Travels</a>
+          <a href="#cv">CV</a>
+        </nav>
+      </header>
+
+      <hr class="header-divider">
+
+      <main id="main-content">
+        <!-- CONTENT: About page. Edit your biography here. -->
+        <section class="page" id="about" aria-label="About" data-page>
+          <div class="bio">
+            <!-- CONTENT: Photos beside the bio. Visitors swipe (or use the arrows
+                 and dots) to see each one. Each <figure class="photo-slide"> is one
+                 photo with its caption; they appear in this order. To add a photo,
+                 copy a whole figure block. -->
+            <div class="portrait photo-carousel" role="region" aria-roledescription="carousel" aria-label="Photos">
+              <div class="photo-track" tabindex="0">
+                <figure class="photo-slide">
+                  <img src="figures/salt-lake-city.jpg" width="4032" height="2268"
+                       alt="Narayan G. Sabhahit looking toward the mountains above Salt Lake City">
+                  <figcaption>Salt Lake City, Utah, March 2026</figcaption>
+                </figure>
+                <figure class="photo-slide">
+                  <img src="figures/death-valley.jpg" width="3840" height="5120"
+                       alt="Narayan G. Sabhahit standing on a rocky ridge above the salt flats of Death Valley">
+                  <figcaption>Death Valley, California, November 2026</figcaption>
+                </figure>
+                <figure class="photo-slide">
+                  <img src="figures/hampta-pass.jpg" width="2112" height="2111"
+                       alt="Narayan G. Sabhahit leaning on a trekking pole beside a mountain stream below snowy slopes near Hampta Pass">
+                  <figcaption>Hampta Pass, Himachal Pradesh, May 2023</figcaption>
+                </figure>
+              </div>
+              <div class="photo-controls" hidden>
+                <button class="photo-prev" type="button" aria-label="Previous photo">&#x2039;</button>
+                <span class="photo-dots"></span>
+                <button class="photo-next" type="button" aria-label="Next photo">&#x203A;</button>
+              </div>
+            </div>
+
+            <div class="bio-text">
+              <p>I am a fourth-year PhD student at the <a href="https://www.networkscienceinstitute.org/">Network Science Institute</a> at Northeastern University in Boston, USA, under the supervision of <a href="https://www.dk-lab.net/dima/">Prof. Dima Krioukov</a> at the <a href="https://www.dk-lab.net/">DK Lab</a>.</p>
+              <p>My research lies at the intersection of random graphs, statistical mechanics, and machine learning. I currently study the theoretical properties of (sparse) random graph models, with applications towards understanding epidemic spreading and machine learning. My enthusiasm for pursuing this flavour of research is fuelled by the idea that much of the complexity we see in nature can be understood through simple models—“complexity from simplicity.”</p>
+              <p>Before joining Northeastern, I earned a BS–MS dual degree in physics from the Indian Institute of Science Education and Research Kolkata (IISER Kolkata). In my master’s thesis, I studied how collective behavior emerges in coupled oscillator systems and explored an information-theoretic approach to identifying higher-order interactions in stock markets.</p>
+              <p>Beyond research, I love traveling and hiking. You can see photos from my trips on my <a href="#travels">Travels page</a>. I also enjoy playing table tennis. I often compete in USATT-rated league tournaments here in Boston and previously played for the IISER Kolkata table tennis team. I also like to trade stocks occasionally for the kick of it!</p>
+            </div>
+          </div>
+
+          <!-- CONTENT: News. Add updates here, newest first. -->
+          <section class="news" aria-labelledby="news-heading">
+            <h2 id="news-heading">News</h2>
+            <ul class="news-list" id="news-list">
+              <li class="news-item">
+                <div class="news-row">
+                  <p class="news-text">I’ll be attending NeurIPS 2026 in Sydney, Australia and presenting a poster at the <a href="https://neurreps.org/">NeurReps workshop</a>.</p>
+                  <time class="news-date" datetime="2026-12-11">Dec 11, 2026</time>
+                </div>
+              </li>
+              <li class="news-item">
+                <div class="news-row">
+                  <p class="news-text">I am giving a contributed talk at the <a href="https://netscisociety.net/events/netsci-2026/">NetSci 2026 conference</a> in Boston, USA.</p>
+                  <span class="news-date">Jun 1–5, 2026</span>
+                </div>
+              </li>
+              <li class="news-item">
+                <div class="news-row">
+                  <p class="news-text">I am co-organizing the <a href="https://mappingcomplexity.net/mainpage/netsci2026/">Network Geometry satellite</a> at the NetSci 2026 conference in Boston, USA.</p>
+                  <time class="news-date" datetime="2026-06-01">Jun 1, 2026</time>
+                </div>
+              </li>
+            </ul>
+            <button class="news-toggle" id="news-toggle" type="button" aria-expanded="false" aria-controls="news-list" hidden>Read more</button>
+          </section>
+        </section>
+
+        <!-- CONTENT: Research. Group entries by type and year, newest first. -->
+        <section class="page" id="research" aria-labelledby="research-heading" data-page>
+          <h2 id="research-heading">Research</h2>
+          <p>Here is a small selection of my research papers. For the full list of my publications and preprints, please see my <a href="https://scholar.google.com/citations?hl=en&amp;user=otM4rPgAAAAJ">Google Scholar profile</a> or my <a href="#cv">CV</a>.</p>
+          <section class="publication-group">
+            <h3>Preprints</h3>
+            <div class="publication-year">
+              <h4>2026</h4>
+              <article class="paper">
+                <div class="paper-heading">
+                  <p class="paper-citation"><span class="paper-marker" aria-hidden="true">&#x2767;</span> Luca Pieleanu, Moritz Laber, <u>Narayan G. Sabhahit</u>, and Dmitri Krioukov. <cite>Percolation in the Stochastic Block Model</cite>. arXiv 2609.27141.</p>
+                  <time class="paper-date" datetime="2026-09-22" title="First posted on arXiv">September 2026</time>
+                </div>
+                <p class="paper-links">
+                  <a href="https://arxiv.org/abs/2609.27141">(arXiv)</a>
+                </p>
+                <details class="paper-details">
+                  <summary>Abstract</summary>
+                  <p>The stochastic block model is a paradigmatic model of networks with community structure. Yet percolation in the model has been studied primarily in cases with a fixed block structure, even though in real networks, the community structure may evolve as the network grows. Here we study percolation in sequences of stochastic block models in which the numbers and sizes of communities, as well as the intra- and intercommunity connection probabilities may all change with the network size. We analyze five such sequences using two methods: linearized self-consistent equations for the locally tree-like models and a branching process at the community scale for the models with nonvanishing clustering. We find that the critical average degree is not generally equal to 1, even in locally tree-like sequences, because the transition depends on how connections are distributed across the evolving community structure. We also show that the community-scale branching process accurately predicts the transition when intercommunity connections are sufficiently sparse, even in the presence of nonvanishing clustering, while a geometric stochastic block model sequence demonstrates the limitations of this method when correlations between intercommunity connections cannot be neglected. These results extend percolation studies in the stochastic block model to more realistic scenarios with evolving community structure, and may provide new methods to derive the upper and lower bounds for the percolation threshold in geometric long-range percolation.</p>
+                </details>
+              </article>
+            </div>
+          </section>
+
+          <section class="publication-group">
+            <h3>Publications</h3>
+            <div class="publication-year">
+              <h4>2026</h4>
+              <article class="paper">
+                <div class="paper-heading">
+                  <p class="paper-citation"><span class="paper-marker" aria-hidden="true">&#x2767;</span> <u>Narayan G. Sabhahit</u><sup>*</sup>, Moritz Laber<sup>*</sup>, Harrison Hartle, Jasper van der Kolk, Samuel V. Scarpino, Brennan Klein, and Dmitri Krioukov. <cite>Deterministic construction of typical networks in network models</cite>. Accepted for publication in <b>Nature Communications</b>.</p>
+                  <time class="paper-date" datetime="2026-12-01" title="Accepted by Nature Communications on December 1, 2026">December 2026</time>
+                </div>
+                <p class="paper-links">
+                  <a href="https://arxiv.org/abs/2512.02254">(arXiv)</a>
+                </p>
+                <details class="paper-details">
+                  <summary>Abstract</summary>
+                  <p>In network science, one often wants to say that a given real-world network appears to come from a particular network model. In statistical physics, the corresponding problem is about how typical a given state, representing real-world data, is in a particular statistical ensemble. One way to address this problem is to measure the distance between the data and the most typical state in the ensemble. Here, we identify the conditions that allow us to define this most typical state. These conditions hold in a wide class of grand canonical ensembles and their random mixtures. Our main contribution is a deterministic construction of a state that converges to this most typical state in the thermodynamic limit. This construction involves rounds of derandomization procedures, some of which deal with derandomizing point processes, an uncharted territory. We illustrate the construction on one particular network model, deterministic hyperbolic graphs, and its application to real-world networks, many of which we find are close to the most typical network in the model. While our main focus is on network models, our results are very general and apply to any grand canonical ensembles and their random mixtures satisfying certain niceness requirements.</p>
+                </details>
+              </article>
+              <article class="paper">
+                <div class="paper-heading">
+                  <p class="paper-citation"><span class="paper-marker" aria-hidden="true">&#x2767;</span> Alesia Chernikova, Moritz Laber, <u>Narayan G. Sabhahit</u>, and Tina Eliassi-Rad. <cite>Robustness and Generalization in Uncertainty-Aware Message Passing Neural Networks</cite>. <b>AISTATS 2026</b>, PMLR 300, 3826–3834.</p>
+                  <time class="paper-date" datetime="2026-05" title="Published in the AISTATS 2026 proceedings">May 2026</time>
+                </div>
+                <p class="paper-links">
+                  <a href="https://proceedings.mlr.press/v300/chernikova26a.html">AISTATS proceedings</a>
+                </p>
+                <details class="paper-details">
+                  <summary>Abstract</summary>
+                  <p>Existing theoretical guarantees for message passing neural networks (MPNNs) assume deterministic node features. We address a more realistic scenario where noise or finite measurement precision introduces uncertainties in node feature values. First, we quantify uncertainty by propagating the moments of node-feature distributions through the MPNN architecture. To propagate moments through activation functions, we use the Taylor expansion and the pseudo-Taylor polynomial expansion. We then use the resulting node embedding distributions to analytically derive probabilistic adversarial robustness certificates for node classification tasks against L<sub>2</sub>-bounded perturbations of node features. Second, we model node features as multivariate random variables and introduce Feature Convolution Distance (FCD<sub>p</sub>), a pseudometric based on the Wasserstein distance. FCD<sub>p</sub> corresponds to the discriminative power of MPNNs at the node level. We show that MPNNs are globally Lipschitz continuous functions with respect to the pseudometric FCD<sub>p</sub>. Using the covering number of the resulting pseudometric space, which is a subset of the Wasserstein space, we derive generalization bounds for MPNNs with uncertainties in node features. Together, these two complementary approaches—moment propagation for adversarial robustness and FCD<sub>p</sub> on the subset of the Wasserstein space for generalization—establish a unified theoretical framework that comprehensively addresses MPNN reliability under node feature uncertainty.</p>
+                </details>
+              </article>
+            </div>
+            <div class="publication-year">
+              <h4>2024</h4>
+              <article class="paper">
+                <div class="paper-heading">
+                  <p class="paper-citation"><span class="paper-marker" aria-hidden="true">&#x2767;</span> Jerry Jones David<sup>*</sup>, <u>Narayan G. Sabhahit</u><sup>*</sup>, Sebastiano Stramaglia, T. Di Matteo, Stefano Boccaletti, and Sarika Jalan. <cite>Functional Hypergraphs of Stock Markets</cite>. <b>Entropy</b> 26, 848.</p>
+                  <time class="paper-date" datetime="2024-10" title="Published in Entropy">October 2024</time>
+                </div>
+                <p class="paper-links">
+                  <a href="https://doi.org/10.3390/e26100848">Entropy</a>
+                </p>
+                <details class="paper-details">
+                  <summary>Abstract</summary>
+                  <p>In stock markets, nonlinear interdependencies between various companies result in nontrivial time-varying patterns in stock prices. A network representation of these interdependencies has been successful in identifying and understanding hidden signals before major events like stock market crashes. However, these studies have revolved around the assumption that correlations are mediated in a pairwise manner, whereas, in a system as intricate as this, the interactions need not be limited to pairwise only. Here, we introduce a general methodology using information-theoretic tools to construct a higher-order representation of the stock market data, which we call functional hypergraphs. This framework enables us to examine stock market events by analyzing the following functional hypergraph quantities: Forman–Ricci curvature, von Neumann entropy, and eigenvector centrality. We compare the corresponding quantities of networks and hypergraphs to analyze the evolution of both structures and observe features like robustness towards events like crashes during the course of a time period.</p>
+                </details>
+              </article>
+              <article class="paper">
+                <div class="paper-heading">
+                  <p class="paper-citation"><span class="paper-marker" aria-hidden="true">&#x2767;</span> <u>Narayan G. Sabhahit</u>, Akanksha S. Khurd, and Sarika Jalan. <cite>Prolonged hysteresis in the Kuramoto model with inertia and higher-order interactions</cite>. <b>Physical Review E</b> 109, 024212.</p>
+                  <time class="paper-date" datetime="2024-02" title="Published in Physical Review E">February 2024</time>
+                </div>
+                <p class="paper-links">
+                  <a href="https://arxiv.org/abs/2303.08363">(arXiv)</a>
+                  <a href="https://doi.org/10.1103/PhysRevE.109.024212">Physical Review E</a>
+                </p>
+                <details class="paper-details">
+                  <summary>Abstract</summary>
+                  <p>The inclusion of inertia in the Kuramoto model has been long reported to change the nature of phase transition, providing a fertile ground to model the dynamical behaviors of interacting units. More recently, higher-order interactions have been realized as essential for the functioning of real-world complex systems ranging from the brain to disease spreading. Yet, analytical insights to decipher the role of inertia with higher-order interactions remain challenging. Here, we study the Kuramoto model with inertia on simplicial complexes, merging two research domains. We develop an analytical framework in a mean-field setting using self-consistent equations to describe the steady-state behavior, which reveals a prolonged hysteresis in the synchronization profile. Inertia and triadic interaction strength exhibit isolated influence on system dynamics by predominantly governing, respectively, the forward and backward transition points. This work sets a paradigm to deepen our understanding of real-world complex systems such as power grids modeled as the Kuramoto model with inertia.</p>
+                </details>
+              </article>
+            </div>
+          </section>
+
+          <p class="contribution-note"><small>* Co-first authors.</small></p>
+        </section>
+
+        <section class="page" id="teaching" aria-labelledby="teaching-heading" data-page>
+          <h2 id="teaching-heading">Teaching</h2>
+          <h3>Instructor of Record</h3>
+          <div class="teaching-row">
+            <div>
+              <p>I teach <em>CNET 5050 — Fundamentals of Complex Networks</em> in Northeastern University’s MS in Complex Network Analysis program. I developed the syllabus, prepared the lecture slides and other teaching materials, and wrote the homework assignments. I teach two classes each week and supervise students’ final projects.</p>
+              <p><a href="pdfs/cnet-5050-syllabus.pdf?v=bc0a91d7">CNET 5050 syllabus (PDF)</a></p>
+            </div>
+            <span class="teaching-term">Fall 2026</span>
+          </div>
+
+          <h3>Teaching Assistant</h3>
+          <div class="teaching-row">
+            <p>I was a teaching assistant for <em>Network Science 2</em> in Northeastern’s Network Science PhD program.</p>
+            <span class="teaching-term">Spring 2025 and Spring 2026</span>
+          </div>
+        </section>
+
+        <section class="page" id="blogs" aria-labelledby="blogs-heading" data-page>
+          <h2 id="blogs-heading">Blogs</h2>
+          <p class="empty-note">Posts coming soon.</p>
+        </section>
+
+        <!-- CONTENT: Travels. Add photos from figures/ and caption each one here. -->
+        <section class="page" id="travels" aria-labelledby="travels-heading" data-page>
+          <h2 id="travels-heading">Travels</h2>
+          <!-- Delete this "coming soon" note when you add the first photo. -->
+          <p class="empty-note">I promise to update this soon :)</p>
+        </section>
+
+        <!-- CONTENT: CV. Update the version in all three PDF URLs when replacing the file. -->
+        <section class="page" id="cv" aria-labelledby="cv-heading" data-page>
+          <div class="cv-bar">
+            <h2 id="cv-heading">Curriculum Vitae</h2>
+            <p><a href="pdfs/narayan-sabhahit-cv.pdf?v=0d00636d" download>Download PDF</a></p>
+          </div>
+          <object class="cv-reader" data="pdfs/narayan-sabhahit-cv.pdf?v=0d00636d#view=FitH&amp;navpanes=0"
+                  type="application/pdf" aria-label="Narayan G. Sabhahit's curriculum vitae">
+            <p><a href="pdfs/narayan-sabhahit-cv.pdf?v=0d00636d">Open CV (PDF)</a></p>
+          </object>
+        </section>
+      </main>
+
+      <!-- CONTENT: Footer, shown on every page. Edit the last updated date here. -->
+      <footer class="site-footer">
+        <div class="footer-rule" aria-hidden="true"><span>&#x2767;</span></div>
+        <p>Last updated December 2026</p>
+      </footer>
+    </div>
+
+    <!-- BEHAVIOR ONLY: Page navigation and News expansion. Content is above. -->
+    <script>
+      (() => {
+        const pages = document.querySelectorAll('[data-page]');
+        const links = Array.from(document.querySelectorAll('.site-nav a'));
+        const siteTitle = document.title;
+
+        function showPage() {
+          const activeLink = links.find(link => link.hash === window.location.hash) || links[0];
+          const selected = activeLink.hash.slice(1);
+
+          pages.forEach(page => { page.hidden = page.id !== selected; });
+          links.forEach(link => {
+            if (link === activeLink) link.setAttribute('aria-current', 'page');
+            else link.removeAttribute('aria-current');
+          });
+
+          document.title = selected === 'about'
+            ? siteTitle
+            : activeLink.textContent + ' — ' + siteTitle;
+        }
+
+        window.addEventListener('hashchange', () => {
+          showPage();
+          window.scrollTo(0, 0);
+        });
+        showPage();
+
+        const newsToggle = document.getElementById('news-toggle');
+        const olderNews = Array.from(document.querySelectorAll('#news-list > .news-item')).slice(3);
+
+        if (olderNews.length > 0) {
+          function setNewsExpanded(expanded) {
+            olderNews.forEach(item => { item.hidden = !expanded; });
+            newsToggle.setAttribute('aria-expanded', String(expanded));
+            newsToggle.textContent = expanded ? 'Show less' : 'Read more';
+          }
+
+          setNewsExpanded(false);
+          newsToggle.hidden = false;
+          newsToggle.addEventListener('click', () => {
+            setNewsExpanded(newsToggle.getAttribute('aria-expanded') !== 'true');
+          });
+        }
+      })();
+    </script>
+
+    <!-- BEHAVIOR ONLY: Photo carousel on the About page. Swiping is built into
+         the browser; this adds the arrows and dots, and lets the frame's height
+         follow each photo. Photos and captions are edited above. -->
+    <script>
+      document.querySelectorAll('.photo-carousel').forEach(carousel => {
+        const track = carousel.querySelector('.photo-track');
+        const slides = Array.from(track.querySelectorAll('.photo-slide'));
+        const controls = carousel.querySelector('.photo-controls');
+        if (slides.length < 2) return;
+
+        const motion = () =>
+          window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+        const step = () => slides[1].offsetLeft - slides[0].offsetLeft;
+        const position = () => track.scrollLeft / step();
+
+        function goTo(index) {
+          const target = (index + slides.length) % slides.length;
+          track.scrollTo({ left: slides[target].offsetLeft, behavior: motion() });
+        }
+
+        const dotContainer = controls.querySelector('.photo-dots');
+        const dots = slides.map((slide, i) => {
+          slide.setAttribute('role', 'group');
+          slide.setAttribute('aria-roledescription', 'slide');
+          slide.setAttribute('aria-label', (i + 1) + ' of ' + slides.length);
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'photo-dot';
+          dot.setAttribute('aria-label', 'Show photo ' + (i + 1));
+          dot.addEventListener('click', () => goTo(i));
+          dotContainer.appendChild(dot);
+          return dot;
+        });
+        controls.hidden = false;
+        carousel.querySelector('.photo-prev').addEventListener('click', () => goTo(Math.round(position()) - 1));
+        carousel.querySelector('.photo-next').addEventListener('click', () => goTo(Math.round(position()) + 1));
+
+        // The frame's height blends between neighbouring photos while swiping.
+        function update() {
+          if (!track.clientWidth || !step()) return;
+          const pos = Math.min(Math.max(position(), 0), slides.length - 1);
+          const i = Math.floor(pos);
+          const here = slides[i].offsetHeight;
+          const next = slides[Math.min(i + 1, slides.length - 1)].offsetHeight;
+          track.style.height = (here + (next - here) * (pos - i)) + 'px';
+          const active = Math.round(pos);
+          dots.forEach((dot, j) => dot.setAttribute('aria-current', String(j === active)));
+        }
+
+        let frame = 0;
+        const schedule = () => {
+          cancelAnimationFrame(frame);
+          frame = requestAnimationFrame(update);
+        };
+        track.addEventListener('scroll', schedule, { passive: true });
+        window.addEventListener('resize', schedule);
+        window.addEventListener('hashchange', schedule);
+        track.querySelectorAll('img').forEach(img => img.addEventListener('load', schedule));
+        update();
+      });
+    </script>
+  </body>
+</html>
